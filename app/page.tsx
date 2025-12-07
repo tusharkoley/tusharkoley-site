@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { ChatWidget } from "@/components/ChatWidget";
 
 const navItems = [
   { href: "#about", label: "About" },
@@ -13,6 +14,8 @@ const navItems = [
 
 export default function HomePage() {
   return (
+
+    <>
     <div className="min-h-screen bg-slate-950 text-slate-50">
       {/* Navbar */}
       <header className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
@@ -257,6 +260,8 @@ export default function HomePage() {
         </div>
       </footer>
     </div>
+    <ChatWidget />
+    </>
   );
 }
 
