@@ -67,7 +67,7 @@ export function ChatWidget() {
     <div className="fixed bottom-4 right-4 w-full max-w-sm rounded-2xl border border-slate-800 bg-slate-950/95 p-4 shadow-2xl backdrop-blur">
       <div className="flex items-center justify-between">
         <h2 className="text-sm font-semibold text-slate-50">
-          Chat with Tushar&apos;s assistant
+          Chat with Tushar&apos;s AI architect assistant
         </h2>
         <span className="text-[10px] uppercase tracking-wide text-slate-500">
           Powered by OpenAI
@@ -77,7 +77,7 @@ export function ChatWidget() {
       <div className="mt-3 max-h-64 space-y-2 overflow-y-auto rounded-lg border border-slate-800 bg-slate-900/60 p-2 text-xs text-slate-200">
         {messages.length === 0 && (
           <p className="text-slate-500">
-            Ask about experience, skills, projects, or how we can help.
+            Ask about AI architecture, MLOps, cloud platforms, or recent roles.
           </p>
         )}
         {messages.map((m, i) => (
